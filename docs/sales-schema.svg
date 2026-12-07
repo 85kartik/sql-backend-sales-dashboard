@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 345" width="860" height="345" role="img" aria-labelledby="title description">
+  <title id="title">Sales database schema</title>
+  <desc id="description">The orders table has primary key id. Each order_items row references orders.id through order_id. The order_items primary key combines order_id and product. One order can have zero or more items.</desc>
+  <rect width="860" height="345" rx="18" fill="#eef7fd"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#192e43">
+    <text x="28" y="39" font-size="24" font-weight="700">Sales database schema</text>
+    <text x="28" y="63" font-size="14" fill="#425d73">PostgreSQL · Order and line item relationship</text>
+    <rect x="28" y="89" width="264" height="160" rx="12" fill="white" stroke="#bed9eb"/>
+    <rect x="508" y="89" width="324" height="224" rx="12" fill="white" stroke="#bed9eb"/>
+    <path d="M40 89H280Q292 89 292 101V129H28V101Q28 89 40 89Z M520 89H820Q832 89 832 101V129H508V101Q508 89 520 89Z" fill="#246698"/>
+    <g font-size="17" font-weight="700" fill="white">
+      <text x="44" y="115">orders</text>
+      <text x="524" y="115">order_items</text>
+    </g>
+    <path d="M29 131H291V162H29Z M509 131H831V162H509Z" fill="#e2f3ff"/>
+    <g font-family="Consolas, monospace" font-size="15">
+      <text x="44" y="152">id</text>
+      <text x="44" y="184">ordered_on</text>
+      <text x="44" y="216">region</text>
+      <text x="524" y="152">order_id</text>
+      <text x="524" y="184">product</text>
+      <text x="524" y="216">category</text>
+      <text x="524" y="248">quantity</text>
+      <text x="524" y="280">unit_price_cents</text>
+    </g>
+    <g text-anchor="end" font-size="13" font-weight="600" fill="#425d73">
+      <text x="276" y="152">INTEGER · PK</text>
+      <text x="276" y="184">DATE</text>
+      <text x="276" y="216">TEXT</text>
+      <text x="816" y="152">INTEGER · PK, FK</text>
+      <text x="816" y="184">TEXT · PK</text>
+      <text x="816" y="216">TEXT</text>
+      <text x="816" y="248">INTEGER</text>
+      <text x="816" y="280">INTEGER</text>
+    </g>
+    <path d="M292 146H508" stroke="#246698" stroke-width="2"/>
+    <circle cx="292" cy="146" r="4" fill="#246698"/>
+    <circle cx="508" cy="146" r="4" fill="#246698"/>
+    <g fill="#246698" font-size="14" font-weight="700">
+      <text x="304" y="136">1</text>
+      <text x="496" y="136" text-anchor="end">0..*</text>
+      <text x="400" y="172" text-anchor="middle">One to many</text>
+    </g>
+    <text x="28" y="318" font-size="13" fill="#425d73">PK = primary key · FK = foreign key</text>
+  </g>
+</svg>
